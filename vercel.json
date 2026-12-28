@@ -4,6 +4,16 @@
       "source": "/reservar",
       "destination": "/agendar",
       "permanent": false
+    },
+    {
+      "source": "/login",
+      "destination": "https://clube-da-bola-gestao.netlify.app/login",
+      "permanent": false
+    },
+    {
+      "source": "/agendar/index.html",
+      "destination": "/agendar",
+      "permanent": false
     }
   ],
   "rewrites": [
