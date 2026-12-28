@@ -1,255 +1,35 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101113"><title>Aniversários e festas | Clube da Bola Jaú</title><meta name="description" content="Aniversários e festas no Clube da Bola em Jaú, SP. Confira os horários, a estrutura e os canais de atendimento."><link rel=icon href="/v2-icon.webp"><link rel="stylesheet" href="/clube-v2.css"><body id="inicio" data-page="festas">
+<header><a data-tab="principal" href="/"><img decoding="async" loading="eager" src="/v2-brand.webp" alt="Clube da Bola Futebol Society"></a><button id="menu" aria-expanded="false" aria-label="Menu">☰</button><nav><a data-tab="principal" href="/">Início</a><a data-tab="locacao" href="/locacao.html">Locação</a><a data-tab="clube" href="/clube.html">O Clube</a><a data-tab="escola" href="/escolinha.html">Escolinha</a><a data-tab="festas" href="/aniversario.html">Aniversários</a><a data-tab="replays" href="/replays.html">Replays</a></nav><a class=btn href="https://www.clubedabolajau.com/agendar"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h18v16H3zM7 3v5m10-5v5M3 11h18"/></svg> Reservar quadra</a></header>
+<main><article hidden data-page="escola">
+<section id="escola">
+<img decoding="async" loading="eager" id="panorama" src="/v2-panorama.webp" alt="Professor de braços erguidos diante das famílias e dos alunos">
+<div class="copy"><img decoding="async" loading="lazy" src="/v2-whiteGB.webp" alt="Escola de futebol Garotos da Bola" width="235">
+<h1>Mais que futebol.<br>Uma família<br><em>em campo.</em></h1>
+<p>Aqui, cada criança aprende, evolui, faz amigos e vive momentos inesquecíveis.</p>
+<div class="actions"><a class="btn" href="#turmas">Matrículas abertas 2027 ↓</a><a href="#copa">Ver fotos ↘</a></div></div></section>
+<section class="light split" id=turmas><img decoding="async" loading="lazy" id=kids class=photo src="/v2-kids.webp" alt="Garotos da Bola em campo"><div><img decoding="async" loading="lazy" class=school src="/v2-school.webp" alt="Escola de Futebol Garotos da Bola"><h2>Encontre sua turma</h2><p>Temporada 2027 · Treinos uma ou duas vezes por semana. Selecione o ano de nascimento para ver os horários.</p><select id=year aria-label="Ano de nascimento"><option value="">Ano de nascimento</option></select><div id=result aria-live=polite></div><div class=actions><a class=btn id=ask href="https://wa.me/5514996695565">Consultar vagas ↗</a><a href="#grade">Ver as 13 turmas ↓</a></div></div></section>
+<section class="light" id="grade" hidden><h3>Horários de 2027</h3><div id="all"></div></section>
+<section class="light split" style="padding-top:12px"><div class="box"><h3>Mensalidades</h3><p>1 treino por semana · R$ 80 por mês<br>2 treinos por semana · R$ 115 por mês</p></div><div class="box"><h3>Matrícula e uniforme</h3><p>R$ 160 à vista no mês de início ou R$ 170 em até 3x no cartão. Inclui camisa, shorts e meião.</p></div></section><section class="split" id="familia"><div><div class="tag">Garotos da Bola</div><h2>Torcida de família</h2><p>Na Copa do Mundo Garotos da Bola, as crianças entram em campo, o professor acompanha cada lance e as famílias torcem junto à lateral. No fim do jogo, todo mundo tem uma história para contar.</p><a href="#copa">Conheça a Copa de 2026 ↓</a></div><img decoding="async" loading="lazy" id="familias" class="photo" src="/v2-familias.webp" alt="Professor de vermelho e famílias na lateral do campo"></section>
+<section id="copa"><div class="tag">Copa do Mundo Garotos da Bola · 2026</div><h2>Momentos que ficam para sempre</h2><div class="album"><button data-p="3" aria-label="Ampliar foto — A entrada dos times e a taça"><img decoding="async" loading="lazy" alt="A entrada dos times e a taça" src="/v2-taca.webp"><span>↗</span></button><button data-p="2" aria-label="Ampliar foto — Chute em direção ao gol"><img decoding="async" loading="lazy" alt="Chute em direção ao gol" src="/v2-chute.webp"><span>↗</span></button><button data-p="4" aria-label="Ampliar foto — Disputa de bola na Copa"><img decoding="async" loading="lazy" alt="Disputa de bola na Copa" data-from="kids"><span>↗</span></button><button data-p="0" aria-label="Ampliar foto — O professor e as famílias à beira do campo"><img decoding="async" loading="lazy" alt="O professor e as famílias à beira do campo" data-from="familias"><span>↗</span></button><button data-p="1" aria-label="Ampliar foto — A torcida reunida com os alunos"><img decoding="async" loading="lazy" alt="A torcida reunida com os alunos" data-from="panorama"><span>↗</span></button></div></section>
+<dialog id="zoom" aria-label="Galeria da Copa"><div class="row"><b id="num"></b><button onclick="zoom.close()">Fechar ×</button></div><img decoding="async" loading="lazy" id="big" alt=""><div class="row"><button onclick="slide(-1)" aria-label="Anterior">←</button><span id="caption" aria-live="polite"></span><button onclick="slide(1)" aria-label="Próxima">→</button></div></dialog>
+</article><article hidden data-page="principal"><section class=hero><div class=tag>Futebol society &nbsp; / &nbsp; Jaú, SP</div><h1>Seu jogo.<br>Sua turma.<br><em>Seu clube.</em></h1><p>Reúna os amigos para o futebol e fique para o churrasco.</p><div class=actions><a class=btn href="https://www.clubedabolajau.com/agendar">Reservar quadra <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg> </a><button onclick="tour.showModal();film.play().catch(()=>{})"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M10 8l6 4-6 4z"/></svg> Ver o Clube</button></div></section>
+<section class="bar live"><div class=row><h3>Horários disponíveis</h3><div class="dates"><button id="todayBtn" aria-pressed="true">Hoje</button><button id="nextBtn" aria-pressed="false">Amanhã</button></div></div><small>Escolha um horário para iniciar sua reserva.</small><div id="schedule"></div><div class=row><small id="fresh" role="status">Consultando a agenda…</small><button id="sync">Atualizar ↻</button><a href="https://www.clubedabolajau.com/agendar">Agenda oficial ↗</a></div></section>
+<section id=opcoes><div class=tag>Dentro e fora de campo</div><h2>Conheça o Clube</h2><div class=cards><a class=card data-tab="locacao" href="/locacao.html"><img decoding="async" loading="lazy" id="aerial" src="/v2-aerial.webp" alt=""><h3>Quadras</h3><span>↗</span></a><a class=card href="https://www.clubedabolajau.com/agendar"><img decoding="async" loading="lazy" id="bar" src="/v2-bar.webp" alt=""><h3>Churrasqueiras</h3><span>↗</span></a><a  class=card data-tab="festas" href="/aniversario.html"><img decoding="async" loading="lazy" id="party" src="/v2-party.webp" alt=""><h3>Aniversários</h3><span>↗</span></a></div><p>Fez um golaço? <a data-tab="replays" href="/replays.html"><b>Reveja seu lance no celular ↗</b></a></p></section>
+
+<section class="split light"><img decoding="async" loading="lazy" class="photo" data-copy="kids" alt="Alunos disputam a bola"><div><img decoding="async" loading="lazy" class="school" src="/v2-school.webp" alt="Garotos da Bola"><h2>O primeiro passe</h2><p>Treinos para nascidos de 2012 a 2022. Encontre a turma do seu filho e conheça a Copa Garotos da Bola.</p><a class="btn" data-tab="escola" href="/escolinha.html">Conhecer a Escolinha →</a></div></section><section id=faq class=split><div><div class=tag>Antes do jogo</div><h2>Dúvidas frequentes</h2><a class=btn href="https://wa.me/5514996695565">Falar no WhatsApp ↗</a></div><div><details open><summary>Como reservo uma quadra?</summary><p>Na agenda, escolha a quadra, a data e o horário. Preencha seus dados e pague o sinal de 50% via Pix. O restante é pago no Clube.</p></details><details><summary>Posso reservar uma churrasqueira?</summary><p>Sim. Na agenda, selecione Churrasqueiras e confira os horários e valores antes de confirmar.</p></details><details><summary>Como funciona a Escolinha?</summary><p>As turmas treinam uma ou duas vezes por semana. Confira as opções de 2027 pelo ano de nascimento e fale com a equipe sobre vagas.</p></details></div></section>
+</article>
+<article data-page="festas"><section class="feature"><div><img decoding="async" loading="lazy" class="seal" src="/v2-seal.webp" alt="Clube da Bola"><div class="tag">Aniversários · Domingos à tarde</div><h1>Seu dia.<br><em>Seu estádio.</em></h1><p>Quatro horas de Clube exclusivo para sua festa, com dois campos para jogar com os amigos.</p><a href="#pacote" class="btn">Montar minha festa ↓</a></div><img decoding="async" loading="lazy" class="poster" data-copy="party" alt="Mesa de aniversário com decoração de futebol"></section>
+<section class="light split" id="pacote"><div><div class="tag">Futebol + festa</div><h2>O que está incluído</h2><ul><li>Dois campos e uso exclusivo do Clube</li><li>Quatro horas no domingo à tarde, em horário a combinar</li><li>Mesas, cadeiras, freezer, micro-ondas e bebedouro</li></ul><p>Quer levar um brinquedo inflável? Combine os detalhes com a equipe.</p></div>
+<div class="box"><h3>Sua festa no Clube</h3><p>Locação · R$ 650</p><label><input type="checkbox" id="park"> Incluir parquinho (+ R$ 100)</label><hr><div class="row"><b>Total</b><h3 aria-live="polite" id="total">R$ 650</h3></div><p>Adiantamento de R$ 100 para reservar a data.</p><a class="btn" id="partyAsk" href="https://wa.me/5514996695565">Consultar data pelo WhatsApp ↗</a></div></section></article>
+<article hidden data-page="replays"><section class="feature replay"><div><div class="tag">Replay Sports · Clube da Bola</div><h1>Fez um golaço?<br><em>Dá o replay.</em></h1><p>Depois da jogada, aperte a botoeira mais próxima do gol. Copie o código do seu campo e cole no aplicativo Replay Sports.</p><div class="actions"><a class="btn" href="https://play.google.com/store/apps/details?id=br.com.replaysports.app">Baixar para Android ↗</a><a href="https://apps.apple.com/br/app/replay-sports/id6450113057">Baixar para iPhone ↗</a></div></div><img decoding="async" loading="lazy" class="rs" src="/v2-rs.webp" alt="Replay Sports"></section>
+<section class="light"><div class="tag">Seu lance no celular</div><h2>Escolha o campo</h2><div class="split"><div class="box"><b>Campo 1 · Frente</b><div class="row"><code>7387a</code><button class="btn copycode">Copiar código</button></div></div><div class="box"><b>Campo 2 · Fundo</b><div class="row"><code>7387b</code><button class="btn copycode">Copiar código</button></div></div></div><p aria-live="polite" id="statusCopy">No aplicativo, encontre o lance para assistir, baixar ou compartilhar.</p><a href="https://www.instagram.com/clubedabolajau/">Marque @clubedabolajau no Instagram ↗</a></section></article>
+<article hidden data-page="locacao"><section class="feature"><div><div class="tag">Locação · Futebol society</div><h1>Seu time.<br><em>Sua quadra.</em></h1><p>Escolha o campo e o horário na agenda oficial. Pague 50% pelo Pix e acerte o restante no Clube.</p><a class="btn" href="https://www.clubedabolajau.com/agendar">Ver horários e preços ↗</a></div><img decoding="async" loading="lazy" class="poster" data-copy="aerial" alt="Quadras iluminadas à noite"></section>
+<section class="light split"><img decoding="async" loading="lazy" class="photo" data-copy="bar" alt="Área de convivência"><div><div class="tag">Depois do apito</div><h2>Fique para a resenha</h2><p>Reserve uma churrasqueira na agenda ou reúna o time no Sport Bar para assistir ao futebol com porções e espetinhos.</p><div class="actions"><a href="https://www.clubedabolajau.com/agendar" class="btn">Ver churrasqueiras ↗</a><a data-tab="replays" href="/replays.html">Rever meu lance →</a></div></div></section></article>
+<article hidden data-page="clube"><section class="feature"><div><img decoding="async" loading="lazy" class="seal" src="/v2-seal.webp" alt="Clube da Bola"><div class="tag">Jardim Novo Horizonte · Jaú</div><h1>Por dentro<br><em>do Clube.</em></h1><p>Conheça as quadras e o espaço onde a turma se encontra depois do jogo.</p><button class="btn" onclick="tour.showModal();film.play().catch(()=>{})"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M10 8l6 4-6 4z"/></svg> Ver vídeo aéreo</button></div><img decoding="async" loading="lazy" class="poster" data-copy="bar" alt="Espaço de convivência"></section>
+<section class="light"><h2>Nossa estrutura</h2><div class="cards"><img decoding="async" loading="lazy" class="photo" src="/v2-extra1.webp" alt="Espaço do Clube da Bola"><img decoding="async" loading="lazy" class="photo" data-copy="aerial" alt="Vista aérea dos campos"><img decoding="async" loading="lazy" class="photo" src="/v2-extra2.webp" alt="Estrutura do Clube"></div><br><div class="actions"><a class="btn" href="#local">Como chegar ↓</a><a href="https://www.youtube.com/watch?v=0s967k8W5TA">Escolinha em ação ↗</a><a href="https://www.youtube.com/watch?v=osQjVGG9sfk">Momentos da Escolinha ↗</a><a href="https://www.youtube.com/@clubedabolajau">YouTube ↗</a></div></section></article>
+<section class="light split" id=local><div><div class=tag>Jaú · São Paulo</div><h2>Como chegar</h2><p>Av. Dudu Ferraz, 1200<br>Jardim Novo Horizonte · Jaú, SP</p><div class=actions><a class=btn href="https://www.google.com/maps/dir/?api=1&destination=Av.+Dudu+Ferraz+1200+Jau+SP"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 22S4 14 4 10a8 8 0 1 1 16 0q0 4-8 12M15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg> Abrir no Maps</a><a href="https://www.google.com/maps/search/?api=1&query=Clube+da+Bola+Ja%C3%BA+SP">Avaliações no Google ↗</a></div></div><div><h3>Funcionamento</h3><p>Segunda a sexta · 16h às 23h30<br>Sábado · 8h às 12h e 14h às 20h30<br>Domingo · 8h às 12h</p><a href="https://www.instagram.com/clubedabolajau/"><b>@clubedabolajau ↗</b></a></div></section></main>
+<footer><div class=row><img decoding="async" loading="eager" src="/v2-brand.webp" width=160 alt="Clube da Bola"><a href="https://wa.me/5514996695565?text=Tenho%20interesse%20em%20patrocinar%20o%20Clube">Seja parceiro do Clube ↗</a><span class=small>Clube da Bola · Jaú, SP</span></div></footer>
+<div class=mobile><a data-tab="principal" href="/"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 10l9-7 9 7v11h-7v-7h-4v7H3z"/></svg> Início</a><a href="https://www.clubedabolajau.com/agendar"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h18v16H3zM7 3v5m10-5v5M3 11h18"/></svg> Agendar</a><a data-tab="escola" href="/escolinha.html"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5zM6 11v6l6 3 6-3v-6M22 9v8"/></svg> Escolinha</a><a href="#local"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 22S4 14 4 10a8 8 0 1 1 16 0q0 4-8 12M15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg> Local</a><a href="https://wa.me/5514996695565"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 17a9 9 0 1 1 4 3l-6 2z"/></svg> WhatsApp</a></div>
+<dialog id=tour><div class=row><b>Clube da Bola · Vista aérea</b><button onclick="tour.close()">Fechar ×</button></div><video id=film controls muted playsinline preload=none src="/dji_fly_20260512_205510_0124_1779052266446_video.MP4"></video></dialog>
+<script src="/clube-v2.js"></script></body></html>
 
-<title>Aniversário no Clube | Clube da Bola Jaú</title>
-
-<meta name="description" content="Comemore seu aniversário com futebol e festa no Clube da Bola Jaú.">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-<link rel="stylesheet" href="style.css">
-</head>
-
-<body>
-
-<!-- =========================
-     TOPO
-========================= -->
-
-<div class="topbar">
-
-  <div class="container">
-
-    <span>CLUBE DA BOLA • JAÚ/SP</span>
-
-    <span>
-      Seg–Sex 16h–23h30 •
-      Sáb 8h–12h / 14h–20h30 •
-      Dom 8h–12h
-    </span>
-
-  </div>
-
-</div>
-
-
-<!-- =========================
-     MENU
-========================= -->
-
-<header>
-
-  <div class="container nav">
-
-    <a class="brand" href="index.html">
-      CLUBE DA <span>BOLA</span>
-    </a>
-
-    <nav class="navlinks" aria-label="Navegação principal">
-      <a href="locacao.html">Locação</a>
-      <a href="clube.html">Conheça o Clube</a>
-      <a href="replays.html">Seu lance no celular</a>
-      <a href="aniversario.html" aria-current="page">Aniversários</a>
-      <a href="escolinha.html">Escolinha</a>
-    </nav>
-
-    <a
-      class="navcta"
-      href="https://www.clubedabolajau.com/agendar" target="_blank" rel="noopener noreferrer"
-    >
-      ALUGAR QUADRA
-    </a>
-
-  </div>
-
-</header>
-
-
-
-<main>
-<section class="page-hero"><div class="container"><div class="eyebrow">Sua festa no Clube</div><h1>Seu aniversário entra em campo.</h1><p>Uma tarde para reunir amigos e família com futebol, diversão e estrutura para comemorar.</p><a class="btn btn-red" href="https://wa.me/5514996695565">QUERO FAZER MINHA FESTA →</a></div></section>
-<section id="aniversario">
-
-  <div class="container">
-
-    <div class="section-head">
-
-      <div class="eyebrow">
-        Seu dia. Do seu jeito.
-      </div>
-
-      <h2>
-        Aniversário no Clube
-      </h2>
-
-      <p class="lead">
-        Comemore com futebol, diversão e muita estrutura.
-        Aos domingos à tarde, o Clube fica exclusivo
-        para sua festa.
-      </p>
-
-    </div>
-
-
-    <div class="party">
-
-
-      <!-- TEXTO -->
-
-      <div class="party-copy">
-
-        <h3>
-          🎉 Futebol + festa
-        </h3>
-
-
-        <ul>
-
-          <li>
-            ✔️ <strong>2 campos disponíveis</strong>
-          </li>
-
-          <li>
-            ✔️ Aos domingos à tarde
-          </li>
-
-          <li>
-            ✔️ Clube exclusivo para vocês
-          </li>
-
-          <li>
-            ✔️ <strong>Possibilidade de brinquedo inflável</strong>
-            caso queira
-          </li>
-
-          <li>
-            ✔️ Mesas e cadeiras
-          </li>
-
-          <li>
-            ✔️ Freezer, micro-ondas e bebedouro
-          </li>
-
-          <li>
-            ✔️ 4 horas de duração
-          </li>
-
-          <li>
-            ✔️ Horário a combinar
-          </li>
-
-          <li>
-            ✔️ Parquinho opcional:
-            +R$100
-          </li>
-
-        </ul>
-
-
-        <div class="party-price-label">
-          VALOR DA LOCAÇÃO
-        </div>
-
-        <div class="party-price">
-          R$650
-        </div>
-
-        <p>
-          Reserva com R$100 antecipado.
-        </p>
-
-
-        <div class="actions">
-
-          <a
-            class="btn btn-red"
-            href="https://wa.me/5514996695565?text=Olá!%20Gostaria%20de%20informações%20sobre%20aniversário%20no%20Clube%20da%20Bola."
-            target="_blank"
-            rel="noopener"
-          >
-            🎉 QUERO FAZER MEU ANIVERSÁRIO
-          </a>
-
-        </div>
-
-      </div>
-
-
-      <!-- FOTO -->
-
-      <div class="party-photo">
-
-        <img
-          src="aniversario.jpg"
-          alt="Aniversário no Clube da Bola"
-        >
-
-        <div class="party-badge">
-
-          <strong>
-            DOMINGOS À TARDE
-          </strong>
-
-          <span>
-            4 horas de festa • horário a combinar
-          </span>
-
-        </div>
-
-      </div>
-
-    </div>
-
-  </div>
-
-</section>
-<section class="segment-contact"><div class="container"><div><h2>Quer falar com a gente?</h2><p>Estamos em Jaú e podemos ajudar você a escolher a melhor experiência.</p></div><a class="btn btn-red" href="https://wa.me/5514996695565" target="_blank" rel="noopener noreferrer">FALAR NO WHATSAPP →</a></div></section>
-</main>
-
-
-<!-- =========================
-     RODAPÉ
-========================= -->
-
-<footer>
-
-  <div class="container footer-row">
-
-    <div>
-      © 2026 Clube da Bola • Jaú-SP
-    </div>
-
-    <div>
-      Futebol • Escolinha • Aniversários • Sport Bar
-    </div>
-
-  </div>
-
-</footer>
-
-<script>
-  document.querySelectorAll('[data-replay-code]').forEach((button) => {
-    button.addEventListener('click', async () => {
-      const code = button.getAttribute('data-replay-code');
-      const status = document.getElementById('replay-copy-status');
-      try {
-        await navigator.clipboard.writeText(code);
-        status.textContent = `Código ${code} copiado. Cole no aplicativo Replay Sports.`;
-        button.textContent = 'Copiado ✓';
-        window.setTimeout(() => { button.textContent = 'Copiar código'; }, 2500);
-      } catch {
-        status.textContent = `Não foi possível copiar automaticamente. Digite ${code} no aplicativo Replay Sports.`;
-      }
-    });
-  });
-</script>
-
-
-</body>
-</html>

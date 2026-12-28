@@ -19,6 +19,24 @@
   "rewrites": [
     {
       "source": "/agendar",
+      "has": [
+        {
+          "type": "query",
+          "key": "day"
+        },
+        {
+          "type": "query",
+          "key": "court"
+        },
+        {
+          "type": "query",
+          "key": "start"
+        }
+      ],
+      "destination": "/api/selecionar"
+    },
+    {
+      "source": "/agendar",
       "destination": "https://clube-da-bola-gestao.netlify.app/reservar"
     },
     {
