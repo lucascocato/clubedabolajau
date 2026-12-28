@@ -1,0 +1,35 @@
+{
+  "redirects": [
+    {
+      "source": "/reservar",
+      "destination": "/agendar",
+      "permanent": false
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/agendar",
+      "destination": "https://clube-da-bola-gestao.netlify.app/reservar"
+    },
+    {
+      "source": "/_next/static/:path*",
+      "destination": "https://clube-da-bola-gestao.netlify.app/_next/static/:path*"
+    },
+    {
+      "source": "/api/reservations",
+      "destination": "https://clube-da-bola-gestao.netlify.app/api/reservations"
+    },
+    {
+      "source": "/api/reservations/receipt",
+      "destination": "https://clube-da-bola-gestao.netlify.app/api/reservations/receipt"
+    },
+    {
+      "source": "/logo-clube.png",
+      "destination": "https://clube-da-bola-gestao.netlify.app/logo-clube.png"
+    },
+    {
+      "source": "/reservas/arena-noite.png",
+      "destination": "https://clube-da-bola-gestao.netlify.app/reservas/arena-noite.png"
+    }
+  ]
+}
