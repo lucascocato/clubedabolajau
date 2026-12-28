@@ -14,6 +14,23 @@
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <link rel="stylesheet" href="style.css">
+<style>
+#escolinha{scroll-margin-top:90px;color:white}
+.gb-top,.gb-action{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.gb-top select{display:block;margin-top:8px;background:#191c22;color:white;border:1px solid #686c74;border-radius:9px;padding:12px 20px;font:inherit;width:100%}
+.gb-top label,.gb-action{font-size:15px;font-weight:600}
+.gb-group{margin:24px 0;border:1px solid #393b42;border-radius:16px;overflow:hidden;background:var(--card)}
+.gb-group h3{padding:14px 22px;background:linear-gradient(105deg,#bc1027,#75091a);font:800 26px 'Barlow Condensed',sans-serif;text-transform:uppercase;margin:0}
+.gb-group table{width:100%;table-layout:fixed;border-collapse:collapse;text-align:left}
+.gb-group :is(th,td){padding:15px 22px;text-align:left;border-bottom:1px solid var(--line);font-size:16px}
+.gb-group thead th{background:#20232a;text-transform:uppercase;letter-spacing:.06em;font-size:13px}
+.gb-group b{display:block;font:700 25px 'Barlow Condensed',sans-serif;color:white}
+.gb-group small,.gb-group td{color:#d1d5de;font-size:14px;font-weight:500}
+.gb-group small{display:block;margin-top:5px}
+.gb-action{margin:26px 0 36px}
+#escolinha [hidden]{display:none!important}
+@media(max-width:640px){.gb-group :is(th,td){padding:12px 5px;font-size:clamp(11px,3.3vw,14px);text-align:center}.gb-group thead th{font-size:11px;letter-spacing:0}.gb-group b{font-size:21px}.gb-group small{font-size:12px}.gb-top label,.gb-action a{width:100%}.gb-group h3{font-size:22px;padding:11px 14px}}
+</style>
 </head>
 
 <body>
@@ -73,7 +90,7 @@
 
 
 <main>
-<section class="page-hero"><div class="container"><div class="eyebrow">Garotos da Bola</div><h1>O futebol começa aqui.</h1><p>Treinos por faixa etária, desenvolvimento esportivo e muita diversão.</p><a class="btn btn-red" href="https://wa.me/5514996695565">CONSULTAR VAGAS →</a></div></section>
+<section class="page-hero"><div class="container"><div class="eyebrow">Escola de futebol · Jaú/SP</div><h1>Garotos da Bola</h1><p>Matrículas abertas para 2027. Treinos uma ou duas vezes por semana para nascidos de 2012 a 2022.</p><a class="btn btn-red" href="#escolinha">VER HORÁRIOS 2027 ↓</a></div></section>
 <section
   class="dark-section"
   id="escolinha"
@@ -81,192 +98,42 @@
 
   <div class="container">
 
-    <div class="section-head">
-
-      <div class="eyebrow">
-        Garotos da Bola
-      </div>
-
-      <h2>
-        Escolinha de futebol
-      </h2>
-
-      <p class="lead">
-        Treinos por faixa etária,
-        com desenvolvimento esportivo
-        e muita diversão.
-      </p>
-
-    </div>
-
-
-    <div class="schedule">
-
-
-      <!-- TARDE -->
-
-      <div class="schedule-card">
-
-        <div class="schedule-title">
-          🌇 <span>TARDE</span>
-          • 2x por semana
-        </div>
-
-        <div class="schedule-row">
-
-          <b>
-            8 a 11 anos
-          </b>
-
-          <small>
-            Segunda e Quarta<br>
-            17h às 18h
-          </small>
-
-        </div>
-
-        <div class="schedule-row">
-
-          <b>
-            12 a 15 anos
-          </b>
-
-          <small>
-            Terça e Quinta<br>
-            17h às 18h
-          </small>
-
-        </div>
-
-      </div>
-
-
-      <!-- NOITE -->
-
-      <div class="schedule-card">
-
-        <div class="schedule-title">
-          🌙 <span>NOITE</span>
-          • 1x por semana
-        </div>
-
-        <div class="schedule-row">
-
-          <b>
-            5 a 7 anos
-          </b>
-
-          <small>
-            Terça<br>
-            18h às 19h
-          </small>
-
-        </div>
-
-        <div class="schedule-row">
-
-          <b>
-            8 a 10 anos
-          </b>
-
-          <small>
-            Quarta<br>
-            18h às 19h
-          </small>
-
-        </div>
-
-        <div class="schedule-row">
-
-          <b>
-            11 a 12 anos
-          </b>
-
-          <small>
-            Quinta<br>
-            18h às 19h
-          </small>
-
-        </div>
-
-      </div>
-
-
-      <!-- SÁBADO -->
-
-      <div class="schedule-card">
-
-        <div class="schedule-title">
-          ☀️ <span>SÁBADO</span>
-          • 1x por semana
-        </div>
-
-        <div class="schedule-row">
-
-          <b>
-            10 a 13 anos
-          </b>
-
-          <small>
-            08h às 09h
-          </small>
-
-        </div>
-
-        <div class="schedule-row">
-
-          <b>
-            5 a 9 anos
-          </b>
-
-          <small>
-            09h às 10h
-          </small>
-
-        </div>
-
-      </div>
-
-
-      <!-- VAGAS -->
-
-      <div class="schedule-card">
-
-        <div class="schedule-title">
-          📋 <span>VAGAS</span>
-        </div>
-
-        <div class="schedule-row">
-
-          <b>
-            Quer entrar?
-          </b>
-
-          <small>
-            Consulte disponibilidade
-          </small>
-
-        </div>
-
-        <div style="padding:20px 22px">
-
-          <a
-            class="btn btn-red"
-            href="https://wa.me/5514996695565?text=Olá!%20Gostaria%20de%20verificar%20a%20disponibilidade%20de%20vaga%20na%20escolinha."
-            target="_blank"
-            rel="noopener"
-          >
-            VERIFICAR VAGA →
-          </a>
-
-        </div>
-
-      </div>
-
-    </div>
-
-
-    <!-- VALORES -->
+    <div class="gb-top"><div><div class="eyebrow">Garotos da Bola · Matrículas abertas</div><h2>Grade de horários 2027</h2></div>
+<label hidden id="gb-filter">Ano de nascimento<select id="gb-year"><option value="">Todos os anos</option><option>2012</option><option>2013</option><option>2014</option><option>2015</option><option>2016</option><option>2017</option><option>2018</option><option>2019</option><option>2020</option><option>2021</option><option>2022</option></select></label></div>
+<div class="gb-group"><h3>2x por semana</h3><table><thead><tr><th>Dia e horário</th><th>Campo 1</th><th>Campo 2</th></tr></thead><tbody><tr><th scope="row">Segunda e quarta<small>17h às 18h</small></th><td><span data-start="2019" data-end="2021"><b>Sub-8</b>2019 a 2021</span></td><td><span data-start="2015" data-end="2018"><b>Sub-12</b>2015 a 2018</span></td></tr>
+<tr><th scope="row">Terça e quinta<small>17h às 18h</small></th><td><span data-start="2014" data-end="2015"><b>Sub-13</b>2014 e 2015</span></td><td><span data-start="2012" data-end="2013"><b>Sub-15</b>2012 e 2013</span></td></tr></tbody></table></div><div class="gb-group"><h3>1x por semana</h3><table><thead><tr><th>Dia e horário</th><th>Campo 1</th><th>Campo 2</th></tr></thead><tbody><tr><th scope="row">Terça<small>18h às 19h</small></th><td><span data-start="2022" data-end="2022"><b>Sub-5</b>2022</span></td><td><span data-start="2020" data-end="2021"><b>Sub-7</b>2020 e 2021</span></td></tr>
+<tr><th scope="row">Quarta<small>18h às 19h</small></th><td><span data-start="2018" data-end="2019"><b>Sub-9</b>2018 e 2019</span></td><td><span data-start="2016" data-end="2017"><b>Sub-11</b>2016 e 2017</span></td></tr>
+<tr><th scope="row">Quinta<small>18h às 19h</small></th><td><span data-start="2014" data-end="2015"><b>Sub-13</b>2014 e 2015</span></td><td>—</td></tr>
+<tr><th scope="row">Sábado<small>8h às 9h</small></th><td><span data-start="2015" data-end="2016"><b>Sub-12</b>2015 e 2016</span></td><td><span data-start="2013" data-end="2014"><b>Sub-14</b>2013 e 2014</span></td></tr>
+<tr><th scope="row">Sábado<small>9h às 10h</small></th><td><span data-start="2019" data-end="2021"><b>Sub-8</b>2019 a 2021</span></td><td><span data-start="2017" data-end="2018"><b>Sub-10</b>2017 e 2018</span></td></tr></tbody></table></div>
+<div class="gb-action"><span aria-live="polite" id="gb-result">Categorias por ano de nascimento</span><a id="gb-contact" class="btn btn-red" href="https://wa.me/5514996695565?text=Tenho%20interesse%20na%20Escolinha%202027" target="_blank" rel="noopener">MATRÍCULA PELO WHATSAPP ↗</a></div>
+<script>
+(()=>{
+const year=document.querySelector('#gb-year');
+function filter(){
+const y=year.value;
+let count=0;
+document.querySelectorAll('.gb-group').forEach(group=>{
+let visible=0;
+group.querySelectorAll('tbody tr').forEach(row=>{
+let hits=0;
+row.querySelectorAll('[data-start]').forEach(team=>{
+team.hidden=!!y && (+y<+team.dataset.start || +y>+team.dataset.end);
+if(!team.hidden) hits++;
+});
+row.hidden=!hits;
+visible+=hits;
+});
+group.hidden=!visible;
+count+=visible;
+});
+document.querySelector('#gb-result').textContent=y?count+(count===1?' turma para nascidos em ':' turmas para nascidos em ')+y:'Categorias por ano de nascimento';
+document.querySelector('#gb-contact').href='https://wa.me/5514996695565?text='+encodeURIComponent('Olá! Gostaria de consultar vagas na Garotos da Bola para 2027'+(y?' para quem nasceu em '+y:'')+'.');
+}
+year.onchange=filter;filter();document.querySelector('#gb-filter').hidden=false;
+})();
+</script>
+<!-- VALORES -->
 
     <div class="prices">
 
