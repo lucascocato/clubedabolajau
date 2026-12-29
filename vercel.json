@@ -44,10 +44,6 @@
       "destination": "https://clube-da-bola-gestao.netlify.app/_next/static/:path*"
     },
     {
-      "source": "/api/reservations",
-      "destination": "https://clube-da-bola-gestao.netlify.app/api/reservations"
-    },
-    {
       "source": "/api/reservations/receipt",
       "destination": "https://clube-da-bola-gestao.netlify.app/api/reservations/receipt"
     },
