@@ -44,3 +44,10 @@
 @media(max-width:700px){.gi-cover{aspect-ratio:1.78}.gi-text strong{min-height:0}#giro{padding-bottom:75px}.gi-links{font-size:13px}.hero .actions{flex-wrap:wrap}.hero .go-giro{flex-basis:fit-content}}
 #gi-detail a.gi-cta{background:#d71d28;color:white;padding:13px 16px;border-radius:8px}
 #giro[hidden],.go-giro[hidden]{display:none!important}
+#giro .gi-promo{align-self:start;background:#101014}
+#giro .gi-promo .gi-cover{aspect-ratio:4/5;width:100%}
+#giro .gi-promo img{object-fit:contain}
+#giro .gi-book,#gi-detail .gi-next{display:block;text-align:center;background:#d71d28;color:white;font:700 17px Arial,sans-serif;padding:16px;cursor:pointer;border:0}
+#gi-detail .gi-next{margin-top:14px;background:#f4f4f4;color:#191919;border-radius:8px;font-size:14px}
+#gi-detail a.gi-cta{justify-content:center}
+@media(max-width:720px){#gi-detail:has(.gi-next)>img{display:none}}
